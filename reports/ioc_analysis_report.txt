@@ -1,0 +1,69 @@
+PYTHON IOC LOG ANALYZER - INVESTIGATION REPORT
+=======================================================
+
+Total IOC findings: 6
+
+SEVERITY SUMMARY
+-------------------------------------------------------
+CRITICAL: 0
+HIGH: 5
+MEDIUM: 1
+LOW: 0
+
+SOURCE IP ACTIVITY
+-------------------------------------------------------
+198.51.100.25: 2 event(s)
+192.0.2.10: 1 event(s)
+192.0.2.15: 1 event(s)
+203.0.113.50: 1 event(s)
+192.0.2.25: 1 event(s)
+192.0.2.30: 1 event(s)
+
+DETAILED FINDINGS
+-------------------------------------------------------
+
+Finding #1
+Severity: HIGH
+Event: Outbound Connection
+Source Ip: 198.51.100.25
+Destination: example.com
+Details: Known IOC match: 198.51.100.25
+
+Finding #2
+Severity: HIGH
+Event: DNS Query
+Source Ip: 192.0.2.15
+Destination: malicious-example.com
+Details: Known IOC match: malicious-example.com
+
+Finding #3
+Severity: HIGH
+Event: Failed Connection
+Source Ip: 203.0.113.50
+Destination: 192.0.2.20
+Details: Known IOC match: 203.0.113.50
+
+Finding #4
+Severity: MEDIUM
+Event: DNS Query
+Source Ip: 192.0.2.25
+Destination: phishing-example.net
+Details: Known IOC match: phishing-example.net
+
+Finding #5
+Severity: HIGH
+Event: Suspicious Connection
+Source Ip: 198.51.100.25
+Destination: malicious-example.com
+Details: Known IOC match: 198.51.100.25
+
+Finding #6
+Severity: HIGH
+Event: Suspicious Connection
+Source Ip: 198.51.100.25
+Destination: malicious-example.com
+Details: Known IOC match: malicious-example.com
+
+ANALYST NOTES
+These results are based on simulated lab data.
+IOC matches require analyst validation before escalation.

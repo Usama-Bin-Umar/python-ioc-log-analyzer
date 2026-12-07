@@ -1,0 +1,5 @@
+indicator,type,severity
+198.51.100.25,ip,high
+203.0.113.50,ip,high
+malicious-example.com,domain,high
+phishing-example.net,domain,medium
