@@ -145,4 +145,4 @@ The example indicators are not confirmation of active malicious infrastructure. 
 
 Cybersecurity learner interested in SOC operations, threat intelligence, incident response, and defensive security.
 
-GitHub: https://github.com/Usama-HealthInformatics
+GitHub: github.com/Usama-Bin-Umar
